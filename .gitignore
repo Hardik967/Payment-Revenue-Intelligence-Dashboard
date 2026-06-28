@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env
+
+# Streamlit Cache
+.streamlit/
+
+# Data Files
+data/*.csv
+data/*.json
+
+# macOS
+.DS_Store
